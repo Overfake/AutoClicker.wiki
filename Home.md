@@ -12,3 +12,4 @@ How to use :
 Next version : 
 - being able to set nb of clicks or a timer which allows you to set "click for 10 seconds every 20 miliseconds".
 - do some basic designing to make it pretier.
+- Make it easier to understand how it works to select coordinates of cursor, because for nondevelopper it seems a little bit too hard if you don't explain where to click (I have no idea why exatly its hard to click anywhere on JFrame and then press CTRL)
