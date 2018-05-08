@@ -1,13 +1,15 @@
 Welcome to the AutoClicker wiki!
 - You cannot yet choose number of clicks now its only 10 clicks
 How to use : 
-- start autoclick bot
-- define interval
-- click on JFrame anywhere except for the JButtons/JTextfields then move your mouse
-- press ctrl then click button "start autobot"
+- Start autoclick bot
+- Choose timer or nbclicks
+- Define timer or nbclicks
+- Define interval
+- Click on JFrame anywhere except for the JButtons/JTextfields then move your mouse
+- Press ctrl then click button "start autobot"
 
-- To stop press "stop autobot"
-- Or wait 10 clicks.
+- To stop click "Stop autobot"
+- Or wait the number of clicks you put or the timer you put to end.
 
 Next version : 
 - _Being able to set nb of clicks or a timer which allows you to set "click for 10 seconds every 20 miliseconds"._ (DONE)
